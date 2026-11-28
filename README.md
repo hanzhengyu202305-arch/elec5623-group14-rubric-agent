@@ -103,5 +103,7 @@ rma --gateway openrouter demo
 | [`dataset/`](dataset/) | 合成测试材料，以及去掉封面的本组 proposal 示例 |
 | [`tests/`](tests/) | 检查程序是否正常工作的自动测试 |
 | [`docs/`](docs/) | 设计、实验、报告和协作说明 |
+| [`rubric-mark-agent/`](rubric-mark-agent/README.md) | 另一版评分工具（FastAPI 后端 + 网页前端，原 `Rubric-mark-agent` 仓库），独立运行 |
+| [`workbench/`](workbench/README.md) | ELEC5623 Track B 的模型效果评测工作台和早期课程材料（原 `elec5623-workbench` 仓库），独立运行 |
 
 项目固定的实验配置见 [Freeze record](docs/FREEZE.md)；AI 辅助开发记录见 [AI_USE.md](AI_USE.md)。
